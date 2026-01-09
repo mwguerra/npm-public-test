@@ -1,0 +1,16 @@
+{
+  "name": "@mwguerra/npm-public-test",
+  "version": "1.0.0",
+  "description": "A public test NPM package for PackGrid testing",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": ["test", "packgrid", "public"],
+  "author": "mwguerra",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mwguerra/npm-public-test.git"
+  }
+}
